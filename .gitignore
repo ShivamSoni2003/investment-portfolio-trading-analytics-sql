@@ -1,0 +1,43 @@
+# External financial datasets
+data/
+results/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+config_local.py
+
+# SQL Server database and backup files
+*.mdf
+*.ndf
+*.ldf
+*.bak
+*.bacpac
+
+# Log and temporary files
+*.log
+*.tmp
+*.temp
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
+.ipynb_checkpoints/
